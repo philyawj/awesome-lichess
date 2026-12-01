@@ -58,6 +58,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 - [Listudy](https://listudy.org/en) - Practice opening repertoires with spaced repetition, including repertoires imported from Lichess studies.
 - [Open Chess](https://jupiutrera.github.io/open-chess/) - Free trainer for web and Android that imports your Lichess games for on-device Stockfish review and builds on Lichess puzzles, opening names, explorer and chessground, with [GPL-3.0 source code](https://github.com/jupiutrera/open-chess).
 - [OpeningTree](https://www.openingtree.com) - Explore a player's opening repertoire and results using their Lichess games.
+- [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted chess platform that pulls your Lichess games through the public Lichess API and reviews them with Stockfish, then explains each mistake in plain words with your own LLM (Ollama, vLLM, LM Studio); play against the engine or a friend, one Docker container, MIT licensed.
 
 ## Streaming
 
