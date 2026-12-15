@@ -81,18 +81,28 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 - [Allie](https://github.com/y0mingzhang/allie) - Model trained on human games, powering [AllieTheChessBot](https://lichess.org/@/AllieTheChessBot), which adapts its play to its opponent's rating.
 - [Arasan](https://github.com/jdart1/arasan-chess) - Multi-platform chess engine with UCI and CECP support, playable on Lichess as [ArasanX](https://lichess.org/@/ArasanX).
-- [BlunderFish](https://github.com/piratesboys/BlunderFish) - This is the worst chess engine in the world, which runs on the [Blunder-Engine](https://lichess.org/@/Blunder-Engine) account.
 - [Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish) - Chess variant engine used by [VariantsBot](https://lichess.org/@/VariantsBot) for playing non-standard variants on Lichess.
 - [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) - Neural-network chess engine powering Lichess odds bots such as [LeelaQueenOdds](https://lichess.org/@/LeelaQueenOdds), which plays with a queen handicap.
 - [Lynx](https://github.com/lynx-chess/Lynx) - C# chess engine with handcrafted evaluation, available to play as [Lynx_BOT](https://lichess.org/@/Lynx_BOT).
 - [Maia Chess](https://github.com/CSSLab/maia-chess) - Models trained to imitate human play at different rating levels, powering [maia1](https://lichess.org/@/maia1), [maia5](https://lichess.org/@/maia5), and [maia9](https://lichess.org/@/maia9).
-- [Pandafish](https://github.com/philyawj/Pandafish) - Lightweight UCI chess engine written in Go, playable on Lichess as [GoPandaFish](https://lichess.org/@/GoPandaFish).
-- [Pandamizu](https://github.com/philyawj/Pandamizu) - Lightweight UCI chess engine written in C++20 with Chess960 support, playable on Lichess as [OneZenPanda](https://lichess.org/@/OneZenPanda).
-- [Pandatran](https://github.com/philyawj/Pandatran) - Lightweight UCI chess engine written in modern Fortran.
 - [Patricia](https://github.com/Adam-Kulju/Patricia) - Aggressive UCI chess engine, playable on Lichess as [PatriciaBot](https://lichess.org/@/PatriciaBot) and [littlePatricia](https://lichess.org/@/littlePatricia).
 - [Psion Chess](https://github.com/vdbergh/psion-chess) - DOSBox-based UCI adapter for the 1985 Psion Chess program, playable on Lichess as [psion-chess](https://lichess.org/@/psion-chess). Release packages include the original program for non-commercial use.
 - [Sunfish](https://github.com/thomasahle/sunfish) - Compact Python chess engine with a UCI interface, playable on Lichess as [sunfish-engine](https://lichess.org/@/sunfish-engine) and [sunfish-nnue-engine](https://lichess.org/@/sunfish-nnue-engine).
 - [Stockfish](https://github.com/official-stockfish/Stockfish) - Open-source chess engine used for Lichess analysis and available for running your own bots.
+
+### Engine Creators
+
+All the contibutors to Awesome-lichess created chess engines
+
+1. [Philyawj](https://github.com/philyawj) created this chess engines:
+
+- [Pandafish](https://github.com/philyawj/Pandafish) - Lightweight UCI chess engine written in Go, playable on Lichess as [GoPandaFish](https://lichess.org/@/GoPandaFish).
+- [Pandamizu](https://github.com/philyawj/Pandamizu) - Lightweight UCI chess engine written in C++20 with Chess960 support, playable on Lichess as [OneZenPanda](https://lichess.org/@/OneZenPanda).
+- [Pandatran](https://github.com/philyawj/Pandatran) - Lightweight UCI chess engine written in modern Fortran.
+
+2. [Piratesboys](https://github.com/piratesboys) created this chess engines:
+
+- [BlunderFish](https://github.com/piratesboys/BlunderFish) - This is the worst chess engine in the world, which runs on the [Blunder-Engine](https://lichess.org/@/Blunder-Engine) account.
 
 ## Development and Data
 
