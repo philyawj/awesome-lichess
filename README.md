@@ -20,6 +20,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 ## Apps and Clients
 
+- [Chebble](https://chebble.com) - A satisfying and relaxing chess interface, based around a physically simulated chess board with sounds generated in real time using modal synthesis. Free; log in with Lichess to play.
 - [Lichess Mobile App](https://lichess.org/app) - Official mobile app information and downloads for playing, solving puzzles, and analyzing games.
 
 ## Blogs
@@ -31,6 +32,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 - [ChessPivot](https://chromewebstore.google.com/detail/kmcnojmaljnfpbddhaenafinjgmghmfd) - Chrome extension adding a button to finished Lichess games that opens them in a free review grading each move and explaining the turning point, with no account needed; an optional paid plan adds mistake tracking across your games.
 - [Extend Lichess](https://lichess.org/page/extend) - Official list of community-made Lichess styles, browser extensions, and related websites.
+- [Lichess Neo](https://github.com/theophile-wallez/LichessNeo) - Browser extension that restyles Lichess and adds post-game reviews, opening training, custom boards, pieces, and sounds.
 - [LiChess Tools](https://siderite.dev/LiChessTools) - Browser extension adding study and analysis tools, opening practice, PGN editing, and interface customization to Lichess.
 
 ## Community Events and Tournaments
@@ -56,6 +58,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 - [Listudy](https://listudy.org/en) - Practice opening repertoires with spaced repetition, including repertoires imported from Lichess studies.
 - [Open Chess](https://jupiutrera.github.io/open-chess/) - Free trainer for web and Android that imports your Lichess games for on-device Stockfish review and builds on Lichess puzzles, opening names, explorer and chessground, with [GPL-3.0 source code](https://github.com/jupiutrera/open-chess).
 - [OpeningTree](https://www.openingtree.com) - Explore a player's opening repertoire and results using their Lichess games.
+- [Patzer](https://github.com/SikamikanikoBG/patzer) - Self-hosted chess platform that pulls your Lichess games through the public Lichess API and reviews them with Stockfish, then explains each mistake in plain words with your own LLM (Ollama, vLLM, LM Studio); play against the engine or a friend, one Docker container, MIT licensed.
 
 ## Streaming
 
@@ -77,12 +80,16 @@ A community-curated directory of tools, projects, guides, articles, and resource
 ### Engines and Models
 
 - [Allie](https://github.com/y0mingzhang/allie) - Model trained on human games, powering [AllieTheChessBot](https://lichess.org/@/AllieTheChessBot), which adapts its play to its opponent's rating.
+- [Arasan](https://github.com/jdart1/arasan-chess) - Multi-platform chess engine with UCI and CECP support, playable on Lichess as [ArasanX](https://lichess.org/@/ArasanX).
 - [BlunderFish](https://github.com/piratesboys/BlunderFish) - This is the worst chess engine in the world, which runs on the [Blunder-Engine](https://lichess.org/@/Blunder-Engine) account.
 - [Fairy-Stockfish](https://github.com/fairy-stockfish/Fairy-Stockfish) - Chess variant engine used by [VariantsBot](https://lichess.org/@/VariantsBot) for playing non-standard variants on Lichess.
 - [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) - Neural-network chess engine powering Lichess odds bots such as [LeelaQueenOdds](https://lichess.org/@/LeelaQueenOdds), which plays with a queen handicap.
 - [Lynx](https://github.com/lynx-chess/Lynx) - C# chess engine with handcrafted evaluation, available to play as [Lynx_BOT](https://lichess.org/@/Lynx_BOT).
 - [Maia Chess](https://github.com/CSSLab/maia-chess) - Models trained to imitate human play at different rating levels, powering [maia1](https://lichess.org/@/maia1), [maia5](https://lichess.org/@/maia5), and [maia9](https://lichess.org/@/maia9).
-- [Pandafish](https://github.com/philyawj/Pandafish) - Minimal Go chess engine with a documented lichess-bot setup, playable on Lichess as [GoPandaFish](https://lichess.org/@/GoPandaFish).
+- [Pandafish](https://github.com/philyawj/Pandafish) - Lightweight UCI chess engine written in Go, playable on Lichess as [GoPandaFish](https://lichess.org/@/GoPandaFish).
+- [Pandamizu](https://github.com/philyawj/Pandamizu) - Lightweight UCI chess engine written in C++20 with Chess960 support, playable on Lichess as [OneZenPanda](https://lichess.org/@/OneZenPanda).
+- [Pandatran](https://github.com/philyawj/Pandatran) - Lightweight UCI chess engine written in modern Fortran.
+- [Patricia](https://github.com/Adam-Kulju/Patricia) - Aggressive UCI chess engine, playable on Lichess as [PatriciaBot](https://lichess.org/@/PatriciaBot) and [littlePatricia](https://lichess.org/@/littlePatricia).
 - [Psion Chess](https://github.com/vdbergh/psion-chess) - DOSBox-based UCI adapter for the 1985 Psion Chess program, playable on Lichess as [psion-chess](https://lichess.org/@/psion-chess). Release packages include the original program for non-commercial use.
 - [Sunfish](https://github.com/thomasahle/sunfish) - Compact Python chess engine with a UCI interface, playable on Lichess as [sunfish-engine](https://lichess.org/@/sunfish-engine) and [sunfish-nnue-engine](https://lichess.org/@/sunfish-nnue-engine).
 - [Stockfish](https://github.com/official-stockfish/Stockfish) - Open-source chess engine used for Lichess analysis and available for running your own bots.
