@@ -91,8 +91,6 @@ A community-curated directory of tools, projects, guides, articles, and resource
 - [Sunfish](https://github.com/thomasahle/sunfish) - Compact Python chess engine with a UCI interface, playable on Lichess as [sunfish-engine](https://lichess.org/@/sunfish-engine) and [sunfish-nnue-engine](https://lichess.org/@/sunfish-nnue-engine).
 - [Stockfish](https://github.com/official-stockfish/Stockfish) - Open-source chess engine used for Lichess analysis and available for running your own bots.
 
-### Engine Creators
-
 All the contibutors to Awesome-lichess created chess engines
 
 1. [Philyawj](https://github.com/philyawj) created this chess engines:
