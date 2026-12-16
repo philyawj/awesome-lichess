@@ -50,6 +50,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 ## Analysis and Training
 
+- [Chess Coach](https://mychesscoach.app) - iOS and Android app for beginners with short lessons, daily puzzles from the Lichess puzzle database, and a practice bot that explains its moves and reviews your game. Free guides on the website; the full course is a paid subscription.
 - [Explain My Chess](https://explainmychess.com) - Free in-browser game review that loads public games by Lichess username or PGN, runs Stockfish on your device, and marks the key moments; an optional paid plan adds written explanations.
 - [Lichess Coaches](https://lichess.org/coach) - Directory of titled chess coaches, with profiles and filters for language and country.
 - [Lichess Profile](https://lichess.erhan.dev) - Shareable player statistics from Lichess games, including results by time control, rating peaks, openings, streaks, and strongest opponents beaten, with [MIT-licensed source code](https://github.com/erhan/lichess-wrapped).
@@ -111,6 +112,7 @@ All the contibutors to Awesome-lichess created chess engines
 - [Lichess API](https://lichess.org/api) - Official documentation for building integrations with games, accounts, tournaments, and bots.
 - [Lichess Open Database](https://database.lichess.org) - Downloadable games, puzzles, and engine evaluations for research and building chess tools.
 - [Lichess Papers](https://github.com/lichess-org/papers) - Bibliography of papers that use Lichess data, study Lichess, or cite Lichess.
+- [Top Lichess Players 2026 Statistics](https://scanchess.com/blog/top-lichess-players-2026-statistics) - Analysis of 181,435 games played in 2026 by the Lichess blitz top 100: time controls, openings, results by color and records, with downloadable CSV data (CC BY 4.0). Free.
 
 ## Contributing
 
