@@ -101,6 +101,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 - [Lichess API](https://lichess.org/api) - Official documentation for building integrations with games, accounts, tournaments, and bots.
 - [Lichess Open Database](https://database.lichess.org) - Downloadable games, puzzles, and engine evaluations for research and building chess tools.
 - [Lichess Papers](https://github.com/lichess-org/papers) - Bibliography of papers that use Lichess data, study Lichess, or cite Lichess.
+- [Top Lichess Players 2026 Statistics](https://scanchess.com/blog/top-lichess-players-2026-statistics) - Analysis of 181,435 games played in 2026 by the Lichess blitz top 100: time controls, openings, results by color and records, with downloadable CSV data (CC BY 4.0). Free.
 
 ## Contributing
 
