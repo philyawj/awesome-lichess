@@ -21,6 +21,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 ## Apps and Clients
 
 - [Chebble](https://chebble.com) - A satisfying and relaxing chess interface, based around a physically simulated chess board with sounds generated in real time using modal synthesis. Free; log in with Lichess to play.
+- [KChess](https://ketansingrole.github.io/KChess/) - Desktop app for macOS, Windows and Linux; log in with Lichess to play rated games, challenges and tournaments, solve Lichess puzzles (rated, plus local Storm, Streak and Rush that work offline), and review games with Stockfish; engine help is off during live Lichess games. Free, with [GPL-3.0-or-later source code](https://github.com/ketansingrole/KChess).
 - [Lichess Mobile App](https://lichess.org/app) - Official mobile app information and downloads for playing, solving puzzles, and analyzing games.
 
 ## Blogs
