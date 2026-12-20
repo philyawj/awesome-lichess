@@ -51,6 +51,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 ## Analysis and Training
 
+- [chessboard.plus](https://chessboard.plus/) - Online classroom for coaches who want to import Lichess studies or review a student’s Lichess games together. In group lessons, students can work on the same position on separate boards while the coach follows each board and gives individual feedback. Students join free. Coaches need a subscription after a seven-day free trial.
 - [Chess Coach](https://mychesscoach.app) - iOS and Android app for beginners with short lessons, daily puzzles from the Lichess puzzle database, and a practice bot that explains its moves and reviews your game. Free guides on the website; the full course is a paid subscription.
 - [ChessVox](https://chessvox.com/tools/analyze-lichess-game) - Browser game review that fetches your recent public Lichess games by username (no Lichess login or account connection), or takes a game link or PGN, and reviews each move with engine analysis and plain-language explanations. Free on the web (ad-supported); the iOS and Android app has an optional paid Premium plan.
 - [Explain My Chess](https://explainmychess.com) - Free in-browser game review that loads public games by Lichess username or PGN, runs Stockfish on your device, and marks the key moments; an optional paid plan adds written explanations.
