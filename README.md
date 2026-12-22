@@ -35,6 +35,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 - [Extend Lichess](https://lichess.org/page/extend) - Official list of community-made Lichess styles, browser extensions, and related websites.
 - [Lichess Neo](https://github.com/theophile-wallez/LichessNeo) - Browser extension that restyles Lichess and adds post-game reviews, opening training, custom boards, pieces, and sounds.
 - [LiChess Tools](https://siderite.dev/LiChessTools) - Browser extension adding study and analysis tools, opening practice, PGN editing, and interface customization to Lichess.
+- [Second](https://github.com/kleinebossie/second) - Chrome and Edge side panel that explains moves on Lichess analysis boards, studies, and finished games, using Stockfish and a small AI model that both run on your computer. The written explanations can contain mistakes. Free, no account, and open source.
 
 ## Community Events and Tournaments
 
