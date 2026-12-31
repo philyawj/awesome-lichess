@@ -52,6 +52,7 @@ A community-curated directory of tools, projects, guides, articles, and resource
 
 ## Analysis and Training
 
+- [Aftermove](https://www.aftermove.co/) - Review completed Lichess games with Stockfish and retry key moves without losing the original line. Free without an account; cross-device saves require a free account, with an optional one-time $9.99 upgrade for full-history analytics.
 - [chessboard.plus](https://chessboard.plus/) - Online classroom for coaches who want to import Lichess studies or review a student’s Lichess games together. In group lessons, students can work on the same position on separate boards while the coach follows each board and gives individual feedback. Students join free. Coaches need a subscription after a seven-day free trial.
 - [Chess Coach](https://mychesscoach.app) - iOS and Android app for beginners with short lessons, daily puzzles from the Lichess puzzle database, and a practice bot that explains its moves and reviews your game. Free guides on the website; the full course is a paid subscription.
 - [Chessic](https://chromewebstore.google.com/detail/chessic-chess-opening-tra/hhfchgljagchbachgeejffnaieoacdho) - Chrome side-panel opening trainer that loads your finished Lichess games by username, shows where each one left your repertoire, and reviews them with Stockfish on your device. Also has spaced-repetition drills, Lichess puzzles sorted by opening, and practice games against Maia. Free, no account, with [GPL-3.0 source code](https://github.com/realhood/chessic).
