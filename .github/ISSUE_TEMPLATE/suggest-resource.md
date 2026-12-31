@@ -6,7 +6,7 @@ title: "Suggest: "
 
 **Pull requests are preferred**
 
-If you're comfortable opening one, please [add your resource directly to the README](https://github.com/philyawj/awesome-lichess/edit/main/README.md). Otherwise, feel free to submit your suggestion below.
+Otherwise, feel free to submit your suggestion below.
 
 ## Resource
 
