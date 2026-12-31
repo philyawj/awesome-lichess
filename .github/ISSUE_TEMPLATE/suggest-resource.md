@@ -4,6 +4,8 @@ about: Recommend a useful resource for the Lichess ecosystem.
 title: "Suggest: "
 ---
 
+**Pull requests are preferred**
+
 ## Resource
 
 Name and link:
