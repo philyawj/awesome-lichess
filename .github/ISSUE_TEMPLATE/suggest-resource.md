@@ -6,8 +6,6 @@ title: "Suggest: "
 
 **Pull requests are preferred**
 
-Otherwise, feel free to submit your suggestion below.
-
 ## Resource
 
 Name and link:
